@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="or">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ICSS Computer Centre, Konisi</title>
+    <style>
+        /* Blue Theme Styling */
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #f0f7ff; color: #333; line-height: 1.6; }
+        header { background-color: #0d47a1; color: white; padding: 40px 20px; text-align: center; }
+        nav { background-color: #1565c0; padding: 12px; text-align: center; position: sticky; top: 0; z-index: 1000; }
+        nav a { color: white; text-decoration: none; margin: 0 15px; font-weight: bold; transition: 0.3s; }
+        nav a:hover { color: #bbdefb; }
+        
+        .container { padding: 20px; max-width: 1000px; margin: auto; background: white; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); margin-top: 20px; }
+        
+        h2 { color: #0d47a1; border-bottom: 3px solid #1565c0; padding-bottom: 10px; margin-top: 30px; }
+        
+        /* Course List */
+        .courses-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px; }
+        .courses-list li { background: #e3f2fd; margin: 5px; padding: 15px; border-radius: 5px; font-weight: bold; color: #0d47a1; border-left: 5px solid #0d47a1; }
+        
+        /* Admission Form */
+        form { background: #f9f9f9; padding: 25px; border-radius: 10px; border: 1px solid #ddd; margin-top: 20px; }
+        input, select, textarea { width: 100%; padding: 12px; margin: 10px 0; border: 1px solid #ccc; border-radius: 5px; box-sizing: border-box; }
+        button { background-color: #0d47a1; color: white; padding: 15px; border: none; border-radius: 5px; cursor: pointer; width: 100%; font-size: 18px; font-weight: bold; transition: 0.3s; }
+        button:hover { background-color: #1565c0; }
+
+        /* Photo Gallery Placeholder */
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 20px; }
+        .gallery-item { background: #ddd; height: 150px; border-radius: 8px; display: flex; align-items: center; justify-content: center; color: #666; font-weight: bold; }
+
+        .contact-info { background: #e3f2fd; padding: 20px; border-left: 8px solid #0d47a1; margin-top: 20px; border-radius: 5px; }
+        
+        footer { text-align: center; padding: 25px; background: #0d47a1; color: white; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ICSS COMPUTER CENTRE</h1>
+    <p style="font-size: 1.2em;">Konisi Hatta, Tulu Road | Government Certified Courses</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#admission">Admission</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+    <section id="about">
+        <h2>ଆମ ବିଷୟରେ (About Us)</h2>
+        <p>ICSS Computer Centre, Konisi ଆପଣଙ୍କୁ ସ୍ୱାଗତ କରୁଛି। ଆମେ ଗତ କିଛି ବର୍ଷ ଧରି ଛାତ୍ରଛାତ୍ରୀମାନଙ୍କୁ ଉନ୍ନତମାନର କମ୍ପ୍ୟୁଟର ଶିକ୍ଷା ପ୍ରଦାନ କରି ପ୍ରତିଷ୍ଠିତ କରିଆସୁଛୁ। ଆମର ମୁଖ୍ୟ ଲକ୍ଷ୍ୟ ହେଉଛି ଆଧୁନିକ ଜ୍ଞାନକୌଶଳ ମାଧ୍ୟମରେ ସମସ୍ତଙ୍କୁ ସ୍ଵାବଲମ୍ବୀ କରିବା।</p>
+    </section>
+
+    <section id="courses">
+        <h2>ଆମର କୋର୍ସଗୁଡ଼ିକ (Our Courses)</h2>
+        <ul class="courses-list">
+            <li>DCA (Diploma in Computer Applications)</li>
+            <li>PGDCA</li>
+            <li>Tally Prime with GST</li>
+            <li>Desktop Publishing (DTP)</li>
+            <li>C, C++, Java & Python</li>
+            <li>Hardware & Networking</li>
+        </ul>
+    </section>
+
+    <section id="admission">
+        <h2>ଅନଲାଇନ୍ ଆଡମିସନ (Online Admission)</h2>
+        <p>ଆମର କୋର୍ସରେ ଯୋଗ ଦେବା ପାଇଁ ତଳେ ଥିବା ଫର୍ମଟି ପୂରଣ କରନ୍ତୁ:</p>
+        <form>
+            <input type="text" placeholder="Student's Full Name" required>
+            <input type="tel" placeholder="Mobile Number" required>
+            <select required>
+                <option value="">Select a Course</option>
+                <option>DCA</option>
+                <option>PGDCA</option>
+                <option>Tally Prime</option>
+                <option>DTP</option>
+                <option>Others</option>
+            </select>
+            <textarea placeholder="Write your address or message..."></textarea>
+            <button type="button" onclick="alert('Thank you! We will contact you soon.')">Submit Now</button>
+        </form>
+    </section>
+
+    <section id="gallery">
+        <h2>ଫଟୋ ଗ୍ୟାଲେରୀ (Student Gallery)</h2>
+        <div class="gallery">
+            <div class="gallery-item">Lab Photo 1</div>
+            <div class="gallery-item">Classroom 2</div>
+            <div class="gallery-item">Student Group 3</div>
+            <div class="gallery-item">Certification 4</div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>ଯୋଗାଯୋଗ କରନ୍ତୁ (Contact Us)</h2>
+        <div class="contact-info">
+            <p><strong>📍 ଠିକଣା:</strong> Konisi Hatta, Tulu Road, Berhampur</p>
+            <p><strong>📞 ଫୋନ୍:</strong> 8658262029, 9337298455</p>
+            <p><strong>📧 ଇମେଲ୍:</strong> Amiticsskonisi@gmail.com</p>
+            <p><strong>🌐 ୱେବସାଇଟ୍:</strong> www.icsscomputet.org</p>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p>© 2026 ICSS Computer Centre | Director: Amit Nanda</p>
+</footer>
+
+</body>
+</html>
